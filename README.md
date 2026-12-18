@@ -61,5 +61,5 @@ Unindo rigor analítico, visão regulatória e design minimalista para construir
 ---
 
 <div align="center">
-  <sub>Pouso Alegre, MG · Aberta a conexões, projetos freelance e oportunidades em Desenvolvimento Web e QA/GxP.</sub>
+  <sub>Pouso Alegre, MG · Aberta a conexões, projetos freelance e oportunidades em Desenvolvimento.</sub>
 </div>
