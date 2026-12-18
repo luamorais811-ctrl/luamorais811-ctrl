@@ -15,7 +15,7 @@ Unindo rigor analítico, visão regulatória e design minimalista para construir
 
 ### 👩‍💻 Sobre mim
 
-* 🔬 Mais de 10 anos de experiência na indústria farmacêutica em ambientes regulados (**GxP**, **ALCOA++**, **CSV** e análise de causa raiz), aplicando essa bagagem na arquitetura, confiabilidade e qualidade de software.
+* 🔬 Mais de 8 anos de experiência na indústria farmacêutica em ambientes regulados (**GxP**, **ALCOA++**, **CSV** e análise de causa raiz), aplicando essa bagagem na arquitetura, confiabilidade e qualidade de software.
 * 🎓 Estudante da formação **Full Stack no DevClub** (Front-end, Back-end e Mobile), construindo projetos reais com foco em interfaces limpas (*high-contrast UI/UX*), suporte multilíngue (**i18n**) e integridade de dados.
 * 🚀 Em evolução contínua em APIs REST, bancos de dados, testes automatizados e integrações com Inteligência Artificial.
 
