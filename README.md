@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou a Luana Morais de Almeida 👋
+# Olá, eu sou a Luana 👋
 
 **Desenvolvedora Web Full Stack & IA em formação (DevClub) | 8 anos em Qualidade, GxP & Integridade de Dados**
 
