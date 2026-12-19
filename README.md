@@ -64,8 +64,8 @@ Unindo rigor analítico, visão regulatória, Inteligência Artificial e design 
 | :--- | :--- | :--- | :---: |
 | **[GxP Audit Pro](https://github.com/luamorais811-ctrl/gxp-audit-pro)** | Plataforma GxP de gestão de desvios OOS/OOT, Audit Trail com hash `SHA-256`, checklists farmacopeicos e BI de Pareto. | Node.js, JS, HTML, CSS | 🟢 Online |
 | **[Dachshund Portal & AI Studio](https://github.com/luamorais811-ctrl/dachshund-v1)** | Portal editorial e comercial trilíngue (PT/EN/ES) com Estúdio de Caricaturas IA (Google Gemini), galeria em SQLite e concierge de leads. | Python, SQLite, JS, Gemini API | 🟢 [Online](https://dachshund-v1.onrender.com) |
-| **NorthStar** | QG pessoal de produtividade com rotina diária, radar de oportunidades por nicho e biblioteca de prompts especialistas. | HTML, CSS, JS, Node.js | 🟡 Em planejamento |
-| **MarginFlow** | Sistema de gestão de projetos freelance com automação de propostas comerciais, precificação inteligente e controle de margem por hora. | Node.js, JS, SQLite | 🟡 Em planejamento |
+| **NorthStar** | QG pessoal de produtividade com rotina diária, radar de oportunidades por nicho e biblioteca de prompts especialistas. | HTML, CSS, JS, Node.js | 🟡 Em andamento |
+| **MarginFlow** | Sistema de gestão de projetos freelance com automação de propostas comerciais, precificação inteligente e controle de margem por hora. | Node.js, JS, SQLite | 🟡 Em andamento |
 
 ---
 
