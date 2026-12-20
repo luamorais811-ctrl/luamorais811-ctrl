@@ -2,7 +2,7 @@
   <a href="./README.md">🇧🇷 Português</a> · 🇺🇸 <strong>English</strong>
 </p>
 
-# Hi, I'm Luana Morais 👋
+# Hi, I'm Luana 👋
 
 **Full-Stack Web Developer in progress | AI & Automation | Senior Quality Control & QA/GxP Specialist**
 
