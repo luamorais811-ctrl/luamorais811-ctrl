@@ -66,7 +66,7 @@ Unindo rigor analítico, visão regulatória, Inteligência Artificial e design 
 
 | Projeto | Descrição | Stack | Status |
 | :--- | :--- | :--- | :---: |
-| [**GxP Audit Pro**](https://github.com/luamorais811-ctrl/gxp-audit-pro) | Plataforma GxP de gestão de desvios OOS/OOT, Audit Trail com hash `SHA-256`, checklists farmacopeicos e BI de Pareto. | Node.js, JS, HTML, CSS | 🟢 Online |
+| [**GxP Audit Pro**](https://github.com/luamorais811-ctrl/gxp-audit-pro) | Plataforma GxP de gestão de desvios OOS/OOT, Audit Trail com hash `SHA-256`, checklists farmacopeicos e BI de Pareto. | Node.js, JS, HTML, CSS | 🟢 [Online](https://gxpauditprov4.com) |
 | [**Dachshund Portal & AI Studio**](https://github.com/luamorais811-ctrl/dachshund-v1) | Portal editorial e comercial trilíngue (PT/EN/ES) com Estúdio de Caricaturas IA (Google Gemini), galeria em SQLite e concierge de leads. | Python, SQLite, JS, Gemini API | 🟢 [Online](https://dachshund-v1.onrender.com) |
 | [**NorthStar**](https://github.com/luamorais811-ctrl/NorthStar) | Sistema operacional pessoal Offline-First (PWA) com cofre AES-256-GCM, Kanban com cronômetro ao vivo, Radar de 30 nichos, Finanças executivas e Alvos (4 idiomas). | HTML, CSS, JS, PWA (Web Crypto) | 🟢 [Online](https://luamorais811-ctrl.github.io/NorthStar/) |
 | **MarginFlow** | Sistema de gestão de projetos freelance com automação de propostas comerciais, precificação inteligente e controle de margem por hora. | Node.js, JS, SQLite | 🟡 Em andamento |
