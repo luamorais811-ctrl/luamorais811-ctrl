@@ -57,7 +57,7 @@ Unindo rigor analítico, visão regulatória, Inteligência Artificial e design 
 
 * **HTML** — DevClub (Rodolfo Mori) · *Dez/2026*
 * **Inteligência Artificial** — Certificação concluída · *2026*
-* **Formação Full-Stack ** — DevClub · *Em andamento*
+* **Formação Full-Stack** — DevClub · *Em andamento*
 
 ---
 
