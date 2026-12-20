@@ -22,7 +22,7 @@ Bridging **8+ years of experience in regulated pharmaceutical Quality Control, D
 
 | Project | Description | Stack | Status |
 | :--- | :--- | :--- | :---: |
-| [**GxP Audit Pro**](https://github.com/luamorais811-ctrl/gxp-audit-pro) | GxP platform for OOS/OOT deviation management, `SHA-256` Audit Trail, pharmacopeial checklists, and Pareto BI analytics. | Node.js, JS, HTML, CSS | 🟢 Online |
+| [**GxP Audit Pro**](https://github.com/luamorais811-ctrl/gxp-audit-pro) | GxP platform for OOS/OOT deviation management, `SHA-256` Audit Trail, pharmacopeial checklists, and Pareto BI analytics. | Node.js, JS, HTML, CSS | 🟢 [Online](https://gxpauditprov4.com) |
 | [**Dachshund Portal & AI Studio**](https://github.com/luamorais811-ctrl/dachshund-v1) | Trilingual (PT/EN/ES) editorial and commercial portal featuring an AI Caricature Studio (Google Gemini), SQLite gallery, and lead concierge. | Python, SQLite, JS, Gemini API | 🟢 [Online](https://dachshund-v1.onrender.com) |
 | [**NorthStar**](https://github.com/luamorais811-ctrl/NorthStar) | Offline-First Personal OS (PWA) with `AES-256-GCM` encrypted vault, live-timer Kanban, 30-niche Market Radar, executive Finance, and Goals (PT/EN/ES/DE). | HTML, CSS, JS, PWA (Web Crypto) | 🟢 [Online](https://luamorais811-ctrl.github.io/NorthStar/) |
 | **MarginFlow** | Freelance project management system with automated commercial proposals, smart pricing, tax presets, and hourly margin tracking. | Node.js, JS, SQLite | 🟡 In Progress |
