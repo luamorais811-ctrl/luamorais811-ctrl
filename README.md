@@ -1,3 +1,6 @@
+<p align="right">
+  🇧🇷 <strong>Português</strong> · <a href="./README.en.md">🇺🇸 English</a>
+</p>
 <div align="center">
 
 # Olá, eu sou a Luana 👋
