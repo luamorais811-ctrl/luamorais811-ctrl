@@ -49,25 +49,28 @@ Unindo rigor analítico, visão regulatória, Inteligência Artificial e design 
 * **Inteligência Artificial & Agentes:** Arquitetura de IA, Engenharia de Prompt, **RAG** e Memória de Agentes, Construção Prática de Agentes e *Vibe Coding*
 * **Automação de Processos:** **n8n**, integrações via APIs/webhooks e fluxos com agentes de IA aplicados a negócios
 
+
+### 🎓 Certificações
+
+* **HTML** — DevClub (Rodolfo Mori) · *Dez/2026*
+* **Inteligência Artificial** — Certificação concluída · *2026*
+* **Formação Full-Stack ** — DevClub · *Em andamento*
+
 ---
 
-### 🏅 Certificações em IA & Tecnologia
-
-* **Simplifica Inteligência Artificial Express** — Simplifica Treinamentos *(8h · Set/2026)*
-* **Missão Programação com IA do Zero** — DevClub *(2026)*
-
----
 
 ### 🚀 Projetos em Destaque
 
 | Projeto | Descrição | Stack | Status |
 | :--- | :--- | :--- | :---: |
-| **[GxP Audit Pro](https://github.com/luamorais811-ctrl/gxp-audit-pro)** | Plataforma GxP de gestão de desvios OOS/OOT, Audit Trail com hash `SHA-256`, checklists farmacopeicos e BI de Pareto. | Node.js, JS, HTML, CSS | 🟢 Online |
-| **[Dachshund Portal & AI Studio](https://github.com/luamorais811-ctrl/dachshund-v1)** | Portal editorial e comercial trilíngue (PT/EN/ES) com Estúdio de Caricaturas IA (Google Gemini), galeria em SQLite e concierge de leads. | Python, SQLite, JS, Gemini API | 🟢 [Online](https://dachshund-v1.onrender.com) |
-| **NorthStar** | QG pessoal de produtividade com rotina diária, radar de oportunidades por nicho e biblioteca de prompts especialistas. | HTML, CSS, JS, Node.js | 🟡 Em andamento |
+| [**GxP Audit Pro**](https://github.com/luamorais811-ctrl/gxp-audit-pro) | Plataforma GxP de gestão de desvios OOS/OOT, Audit Trail com hash `SHA-256`, checklists farmacopeicos e BI de Pareto. | Node.js, JS, HTML, CSS | 🟢 Online |
+| [**Dachshund Portal & AI Studio**](https://github.com/luamorais811-ctrl/dachshund-v1) | Portal editorial e comercial trilíngue (PT/EN/ES) com Estúdio de Caricaturas IA (Google Gemini), galeria em SQLite e concierge de leads. | Python, SQLite, JS, Gemini API | 🟢 [Online](https://dachshund-v1.onrender.com) |
+| [**NorthStar**](https://github.com/luamorais811-ctrl/NorthStar) | Sistema operacional pessoal Offline-First (PWA) com cofre AES-256-GCM, Kanban com cronômetro ao vivo, Radar de 30 nichos, Finanças executivas e Alvos (4 idiomas). | HTML, CSS, JS, PWA (Web Crypto) | 🟢 [Online](https://luamorais811-ctrl.github.io/NorthStar/) |
 | **MarginFlow** | Sistema de gestão de projetos freelance com automação de propostas comerciais, precificação inteligente e controle de margem por hora. | Node.js, JS, SQLite | 🟡 Em andamento |
+| **MetroGard** | Plataforma de metrologia e calibração em ambiente regulado (em desenvolvimento). | HTML, CSS, JS | 🟡 Em andamento |
 
 ---
+
 
 <div align="center">
   <sub>Pouso Alegre, MG · Aberta a conexões, projetos freelance e oportunidades em Desenvolvimento Web, IA/Automação e QA/GxP.</sub>
